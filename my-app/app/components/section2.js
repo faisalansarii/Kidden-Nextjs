@@ -1,0 +1,44 @@
+import { Dosis } from 'next/font/google';
+
+
+const dosis = Dosis({
+  subsets: ['latin'] ,
+});
+
+export default function Section2() {
+
+    return (
+            <div className={`${dosis.className} mt-20 w-full h-280 xl:h-200 flex flex-col xl:flex-row justify-center items-center`}>
+                <div className="relative h-[640px] w-90 sm:w-120 xl:w-140">
+                    <img className="h-110 sm:h-130 lg:h-145 sm:w-125" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/about-girl.png"/>
+                    <img className="absolute z-10 h-80 sm:h-100 lg:h-110 top-32 right-6 sm:right-26" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/giraffe.png"/>
+                    <img className="absolute z-10 h-12 top-36 left-5" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/element-3.png" />
+                    <img className="h-15 lg:h-20 absolute z-10 top-64 sm:right-100 xl:right-120 " src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/element-1.png"/>
+                    <img className="h-18 lg:h-24 absolute z-10 top-96 left-7" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/element-10.png"/>
+                </div>
+
+
+                <div className="ml-6 flex flex-col justify-center h-full w-full xl:w-150 h-full px-4 sm:px-5 xl:px-0 self-start">
+                    <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Learning Is An Adventure!</h4>
+                    <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] lg:leading-[72px] mb-[20px] whitespace-nowrap w-fit xl:w-140">Where Little Hands<br/>Create Big Dreams!</h2>
+                    <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl w-fit mb-[30px]">Kindergarten is an early childhood educational environment where most young<br/> children, typically aged 4 to 6, engage in foundational learning experiences. The<br/> focus is on fostering social, emotional, cognitive, and physical development<br/> through a mix of structured activities and play.</p>
+
+                    <div className="mb-10 flex flex-row gap-10 sm:gap-30">
+                        <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">Fully Home Like <br/>Environment</h3>
+                        <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">100% Quaity Safety <br/>And Security</h3>
+                    </div>
+
+
+                    <div className="flex flex-row gap-6 sm:gap-15">
+                        <button className="text-white font-semibold bg-[#EF6024] h-13 w-40 rounded-xl cursor-pointer">More About Us!</button>
+                        
+                        <div className="flex flex-col">
+                            <span className="text-[#343434] font-semibold text-[16px]">Call For Booking</span>
+                            <span className="text-[#F9B001] text-[28px] font-bold">123-456-7890</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    )
+}
