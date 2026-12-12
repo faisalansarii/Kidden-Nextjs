@@ -10,7 +10,7 @@ const dosis = Dosis({
 export default function Section10() {
 
     return (
-        <div className={`${dosis.className} relative flex flex-col w-full h-480 md:h-360 lg:h-230 flex items-center pt-25`}>
+        <div className={`${dosis.className} relative flex flex-col w-full h-480 md:h-360 lg:h-250 flex items-center pt-25`}>
             <img className="hidden md:block absolute top-25 left-0 h-30 xl:h-40" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/bear-in-tree.png" />
             <img className="hidden md:block absolute top-20 right-0 h-20 xl:h-30" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/tree-doth-right.png" />
 
