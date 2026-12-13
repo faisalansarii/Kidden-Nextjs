@@ -8,7 +8,7 @@ const dosis = Dosis({
 export default function Section1() {
 
     return (
-        <div className={`${dosis.className} relative w-full h-[435px] xl:h-[540px] 2xl:h-[670px] bg-[#FFE39F] flex overflow-hidden px-8 xl:px-0 justify-center`}>
+        <div className={`${dosis.className} relative w-full h-[435px] xl:h-[540px] 2xl:h-[670px] bg-[#FFDC82] flex overflow-hidden px-8 xl:px-0 justify-center`}>
 
           <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/pattern-1.png" 
                 className="absolute bg-[#FFE39F]" />

@@ -1,5 +1,3 @@
-'use client';
-
 import { Dosis } from 'next/font/google';
 import Card2 from "./card2.js"
 
@@ -7,15 +5,6 @@ import Card2 from "./card2.js"
 const dosis = Dosis({
   subsets: ['latin'],
 });
-
-// Swap in your own content and images
-const programs = [
-  { title: "Story Corner", age: "Age 2-4", text: "Read-aloud sessions that build listening and new words.", img: "https://placehold.co/600x450/FCE3D6/343434?text=Stories", accent: "bg-[#EF6024]" },
-  { title: "Little Scientists", age: "Age 4-6", text: "Simple experiments that get children asking why.", img: "https://placehold.co/600x450/DCEFFA/343434?text=Science", accent: "bg-[#2F7FB5]" },
-  { title: "Music and Movement", age: "Age 3-5", text: "Songs, rhythm games and dancing to build coordination.", img: "https://placehold.co/600x450/EAF1C8/343434?text=Music", accent: "bg-[#6F8214]" },
-  { title: "Garden Explorers", age: "Age 3-6", text: "Planting and watering to learn how things grow.", img: "https://placehold.co/600x450/F6E7B8/343434?text=Garden", accent: "bg-[#A66B00]" },
-  { title: "Art Studio", age: "Age 2-5", text: "Paint, clay and collage with room to get messy.", img: "https://placehold.co/600x450/EBDDF5/343434?text=Art", accent: "bg-[#7A4FA3]" },
-];
 
 
 export default function Section4() {
