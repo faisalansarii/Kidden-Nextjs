@@ -10,6 +10,7 @@ import Section6 from "./components/section6"
 import Section7 from "./components/section7"
 import Section9 from "./components/section9"
 import Section10 from "./components/section10"
+import Section11 from "./components/section11"
 
 
 
@@ -26,6 +27,7 @@ export default function Home() {
             <Section7 />
             <Section9 />
             <Section10 />
+            <Section11 />
         </main>
   );
 }

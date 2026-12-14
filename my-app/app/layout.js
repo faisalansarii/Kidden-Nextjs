@@ -56,7 +56,15 @@ export default function RootLayout({ children }) {
 
         </div>
 
-        {children}</body>
+        {children}
+        
+
+            <div className={`${dosis.className} relative`}>
+                <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/footer-background.png" className="w-full"/>
+                <p className="absolute bottom-2 text-center w-full text-white">© Copyright 2026 ThemeEaster. All Rights Reserved.</p>
+            </div>
+
+        </body>
     </html>
   );
 }
