@@ -28,7 +28,7 @@ export default function Section11() {
                         <div className="ml-5 h-1 w-9 bg-[#F15F25] rounded-2xl"></div>
                     </div>
 
-                    <ul class="list-disc list-inside  marker:text-[#F15F25] space-y-5 text-[18px] text-[#5F5F5F] mt-8">
+                    <ul className="list-disc list-inside  marker:text-[#F15F25] space-y-5 text-[18px] text-[#5F5F5F] mt-8">
                         <li>Kindergarten</li>
                         <li>Our Teachers</li>
                         <li>Blog Page</li>

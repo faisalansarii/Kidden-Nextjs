@@ -10,9 +10,11 @@ const dosis = Dosis({
 export default function Card2({img , age , heading , description , color}) {
     return (
         <div className={`${dosis.className} h-120 md:h-115 flex items-center flex-col relative mt-6 mx-4 md:mx-0`}>
-            <img className="h-100 md:h-80 w-150 md:w-95 rounded-2xl bg-cover" src={img} />
+        <div className="overflow-hidden rounded-2xl">
+            <img className="h-100 md:h-80 w-150 md:w-95 rounded-2xl object-cover scale-105 hover:translate-x-2 transition-transform duration-800 ease-out" src={img} />
+        </div>
 
-            <div className="bg-[#FFE8B6] h-65 md:h-66 mx-10 md:mx-0 sm:w-130 md:w-85 rounded-4xl absolute top-55 md:top-45 flex flex-col items-center px-4">
+            <div className="bg-[#FFE8B6] h-65 md:h-66 mx-10 md:mx-0 sm:w-80 md:w-85 rounded-4xl absolute top-55 md:top-45 flex flex-col items-center px-4">
                 <div className={`absolute bottom-52 bg-[#EF6024] h-13 w-36 mb-5 rounded-4xl text-white text-lg font-semibold flex items-center justify-center`}>{age}</div>
                 <h3 className="text-[#343434] text-[22px] font-bold mt-18 mb-[10px] text-center tracking-[-1px]">{heading}</h3>
                 <p className="text-[#5F5F5F] text-lg  text-center">{description}</p>

@@ -1,5 +1,9 @@
+"use client"
+
 import { Dosis } from 'next/font/google';
 import Card2 from "./card2.js"
+import { useState } from 'react';
+import { ArrowRight , ArrowLeft } from 'lucide-react';
 
 
 const dosis = Dosis({
@@ -7,11 +11,84 @@ const dosis = Dosis({
 });
 
 
+const cardContent = [
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-4-410x490.jpg" ,
+        age : "Age 3-5 Years" ,
+        heading : "Knowledge Nest" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-3-410x490.jpg" ,
+        age : "Age 4-6 Years" ,
+        heading : "Creative Kids" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+        {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-2-410x490.jpg" ,
+        age : "Age 2-4 Years" ,
+        heading : "Bright Minds" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-8-768x480.jpg" ,
+        age : "Age 2-4 Years" ,
+        heading : "Physical Development" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-7-768x480.jpg" ,
+        age : "Age 3-5 Years" ,
+        heading : "Speech Correction" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" ,
+        age : "Age 4-6 Years" ,
+        heading : "Drawing and Colors" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-5-410x490.jpg" ,
+        age : "Age 2-4 Years" ,
+        heading : "Discipline Program" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+    {
+        img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-4-410x490.jpg" ,
+        age : "Age 3-5 Years" ,
+        heading : "Juinior Nursery" ,
+        description : "A kindergarten is an educational environment designed for young children, typically age..." ,
+        color : "bg-[#EF6024]"
+    } ,
+];
+
+
+
 export default function Section4() {
+
+    const[currentIndex , setCurrentIndex] = useState(0);
+    const cardsPerView = 3;
+    const cardsToMove = 2;
+
+    const nextSlide = () => {
+        setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8)
+    }
+
+    const prevSlide = () => {
+        setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2) + 8) % 8)
+    }
 
 
   return (
-    <div className={`${dosis.className} w-full py-20 px-4 bg-white`}>
+    <div className={`${dosis.className} flex flex-col items-center justify-center w-full py-20 px-4 bg-white`}>
         <div className="w-fit grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-2 sm:gap-4 md:gap-14 xl:gap-16 md:mx-auto">
             <div className="w-full md:w-fit">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px] w-full md:w-fit">Learning Is An Adventure!</h4>
@@ -26,10 +103,32 @@ export default function Section4() {
         </div>
 
 
-        <div className="flex flex-wrap justify-center gap-6 mt-12">
-            <Card2 img="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-4-410x490.jpg" age="Age 3-5 Years" heading="Knowlegde Nest" description="A kindergarten is an educational environment designed for young children, typically age..." color="bg-[#EF6024]" />
-            <Card2 img="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-3-410x490.jpg" age="Age 4-6 Years" heading="Creative Kids" description="A kindergarten is an educational environment designed for young children, typically age..." color="bg-[#EF6024]" />
-            <Card2 img="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-2-410x490.jpg" age="Age 2-4 Years" heading="Bright Minds" description="A kindergarten is an educational environment designed for young children, typically age..." color="bg-[#EF6024]" />
+        <div className="relative overflow-hidden mt-12 w-107 md:w-215 xl:w-320 px-4">
+
+            <div className="flex gap-6 transition-transform duration-700 ease-in-out"
+                    style={{
+                        transform: `translateX(-${currentIndex * 425}px)`
+                    }}>
+                {cardContent.map((card, index) => (
+                    <div key={index} className="w-[400px] h-[530px] md:h-[500px] shrink-0">
+                        <Card2
+                            img={card.img}
+                            age={card.age}
+                            heading={card.heading}
+                            description={card.description}
+                            color={card.color} />
+                    </div>
+                ))}
+            </div>
+
+            <button onClick={prevSlide} className={`absolute left-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+                <ArrowLeft size={30} className=""/>
+            </button>
+            
+            <button onClick={nextSlide} className={`absolute right-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+                <ArrowRight size={30} className=""/>
+            </button>
+
         </div>
 
 
