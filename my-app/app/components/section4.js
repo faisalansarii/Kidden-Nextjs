@@ -2,7 +2,7 @@
 
 import { Dosis } from 'next/font/google';
 import Card2 from "./card2.js"
-import { useState } from 'react';
+import { useState , useEffect } from 'react';
 import { ArrowRight , ArrowLeft } from 'lucide-react';
 
 
@@ -17,56 +17,64 @@ const cardContent = [
         age : "Age 3-5 Years" ,
         heading : "Knowledge Nest" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#FFE8B6]" ,
+        color2 : "bg-[#EF6024]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-3-410x490.jpg" ,
         age : "Age 4-6 Years" ,
         heading : "Creative Kids" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#FFE8B6]" ,
+        color2 : "bg-[#EF6024]"
     } ,
         {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-2-410x490.jpg" ,
         age : "Age 2-4 Years" ,
         heading : "Bright Minds" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#FFE8B6]" ,
+        color2 : "bg-[#EF6024]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-8-768x480.jpg" ,
         age : "Age 2-4 Years" ,
         heading : "Physical Development" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#E0F2C0]" ,
+        color2 : "bg-[#A5BE25]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-7-768x480.jpg" ,
         age : "Age 3-5 Years" ,
         heading : "Speech Correction" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#FFE8B6]" ,
+        color2 : "bg-[#F9B001]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" ,
         age : "Age 4-6 Years" ,
-        heading : "Drawing and Colors" ,
+        heading : "Drawing and Color1s" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#CCECFF]" ,
+        color2 : "bg-[#A3D2EE]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-5-410x490.jpg" ,
         age : "Age 2-4 Years" ,
         heading : "Discipline Program" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#FFE8B6]" ,
+        color2 : "bg-[#EF6024]"
     } ,
     {
         img : "https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-4-410x490.jpg" ,
         age : "Age 3-5 Years" ,
         heading : "Juinior Nursery" ,
         description : "A kindergarten is an educational environment designed for young children, typically age..." ,
-        color : "bg-[#EF6024]"
+        color1 : "bg-[#E0F2C0]" ,
+        color2 : "bg-[#A5BE25]"
     } ,
 ];
 
@@ -75,16 +83,31 @@ const cardContent = [
 export default function Section4() {
 
     const[currentIndex , setCurrentIndex] = useState(0);
+    const[timerKey, setTimerKey] = useState(0);
     const cardsPerView = 3;
     const cardsToMove = 2;
 
     const nextSlide = () => {
-        setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8)
+        setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
+        setTimerKey((prev) => prev+1)
     }
 
     const prevSlide = () => {
-        setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2) + 8) % 8)
+        setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2) + 8) % 8);
+        setTimerKey((prev) => prev+1)
     }
+
+
+
+    useEffect(() => {
+        const timer = setInterval(() => {
+            setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
+        } , 6000);
+
+        return () => {
+            clearInterval(timer);
+        }
+    } , [timerKey]);
 
 
   return (
@@ -105,7 +128,7 @@ export default function Section4() {
 
         <div className="relative overflow-hidden mt-12 w-107 md:w-215 xl:w-320 px-4">
 
-            <div className="flex gap-6 transition-transform duration-700 ease-in-out"
+            <div className="flex gap-6 transition-transform duration-2500 ease-in-out"
                     style={{
                         transform: `translateX(-${currentIndex * 425}px)`
                     }}>
@@ -116,7 +139,8 @@ export default function Section4() {
                             age={card.age}
                             heading={card.heading}
                             description={card.description}
-                            color={card.color} />
+                            color1={card.color1}
+                            color2={card.color2} />
                     </div>
                 ))}
             </div>

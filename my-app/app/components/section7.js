@@ -7,7 +7,7 @@ const dosis = Dosis({
 
 const bgImg = "bg-[url('https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/service-bg.png')]";
 
-export default function Section2() {
+export default function Section7() {
 
     return (
         <div className={`${dosis.className} bg-[#F0EFEB] w-full h-540 sm:h-320 md:h-340 lg:h-250 flex justify-center items-center py-20`}>
