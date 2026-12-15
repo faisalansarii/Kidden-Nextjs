@@ -126,7 +126,7 @@ export default function Section4() {
         </div>
 
 
-        <div className="relative overflow-hidden mt-12 w-107 md:w-215 xl:w-320 px-4">
+        <div className="relative overflow-hidden mt-12 h-140 w-107 md:w-215 xl:w-320 px-4">
 
             <div className="flex gap-6 transition-transform duration-2500 ease-in-out"
                     style={{
@@ -152,6 +152,29 @@ export default function Section4() {
             <button onClick={nextSlide} className={`absolute right-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                 <ArrowRight size={30} className=""/>
             </button>
+
+
+            <div className="hidden md:block flex justify-center gap-2 mt-10">
+                {cardContent.map((card , index) => {
+                    if(index%2 == 0) {
+                        return (
+                            <button
+                                key={index}
+                                onClick={() => {
+                                    setCurrentIndex(index);
+                                    setTimerKey((prev) => prev + 1);
+                                }}
+                                className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 
+                                            ${currentIndex === index
+                                                ? "bg-[#EF6024] shadow-[0_0_0px_4px_rgba(239,96,36,0.45)]"
+                                                : "bg-gray-300"
+                                            }`}>
+
+                            </button>
+                        )
+                    }
+                })}
+            </div>
 
         </div>
 

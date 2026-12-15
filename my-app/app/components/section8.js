@@ -48,7 +48,7 @@ export default function Section8() {
     const[timerKey , setTimerKey] = useState(0);
 
     const nextSlide = () => {
-        setCurrentIndex((prev) => (prev + 1));
+        setCurrentIndex((prev) => (prev + 1) % 4);
         setTimerKey((prev) => prev + 1);
     }
 
@@ -106,6 +106,22 @@ export default function Section8() {
                     <button onClick={nextSlide} className={`absolute right-2 top-45 z-100 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                         <ArrowRight size={30} className=""/>
                     </button>
+
+                    <div className="flex justify-center gap-2 mt-12">
+                        {cardContent.map((card , index) => (
+                            <button
+                                key={index}
+                                onClick={() => {
+                                    setCurrentIndex(index);
+                                    setTimerKey((prev) => prev + 1);
+                                }}
+                                className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 
+                                    ${currentIndex === index
+                                        ? "bg-[#EF6024] shadow-[0_0_0px_4px_rgba(239,96,36,0.45)]"
+                                        : "bg-gray-300"
+                                    }`} />
+                        ))}
+                    </div>
 
                 </div>
                 
