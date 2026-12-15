@@ -32,7 +32,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col overflow-x-hidden">
         
         <div className="w-screen flex justify-center sticky top-0 z-100 shadow-sm bg-white">
           <div className={`${dosis.className} w-300 text-black flex items-center justify-between px-12 lg:px-6 xl:px-20 2xl:px-0 py-3 h-23 bg-white`}>

@@ -1,5 +1,6 @@
 import { Dosis } from 'next/font/google';
-
+import { PhoneCall , Shirt } from 'lucide-react';
+import { Building } from 'lucide-react';
 
 const dosis = Dosis({
   subsets: ['latin'] ,
@@ -24,21 +25,32 @@ export default function Section2() {
                     <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl w-fit mb-[30px]">Kindergarten is an early childhood educational environment where most young<br/> children, typically aged 4 to 6, engage in foundational learning experiences. The<br/> focus is on fostering social, emotional, cognitive, and physical development<br/> through a mix of structured activities and play.</p>
 
                     <div className="mb-10 flex flex-row gap-10 sm:gap-30">
-                        <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">Fully Home Like <br/>Environment</h3>
-                        <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">100% Quaity Safety <br/>And Security</h3>
+                        <div className="flex gap-3">
+                            <Building size={40} className="mt-2 text-[#EF6024]" />
+                            <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">Fully Home Like <br/>Environment</h3>
+                        </div>
+
+                        <div className="flex gap-3">
+                            <Shirt size={40} className="mt-2 text-[#EF6024]" />
+                            <h3 className="text-[#343434] text-[20px] font-bold mb-[10px] whitespace-nowrap">100% Quaity Safety <br/>And Security</h3>
+                        </div>
                     </div>
 
 
                     <div className="flex flex-row gap-6 sm:gap-15">
                         <button className="text-white font-semibold bg-[#EF6024] h-13 w-40 rounded-xl cursor-pointer">More About Us!</button>
                         
-                        <div className="flex flex-col">
-                            <span className="text-[#343434] font-semibold text-[16px]">Call For Booking</span>
-                            <span className="text-[#F9B001] text-[28px] font-bold">123-456-7890</span>
+                        <div className="flex gap-3">
+                            <PhoneCall size={40} className="mt-2 text-[#EF6024]"/>
+
+                            <div className="flex flex-col">
+                                <span className="text-[#343434] font-semibold text-[16px]">Call For Booking</span>
+                                <span className="text-[#F9B001] text-[28px] font-bold">123-456-7890</span>
+                            </div>
                         </div>
                     </div>
 
-                </div>
+                </div>  
             </div>
     )
 }

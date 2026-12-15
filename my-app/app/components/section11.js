@@ -21,7 +21,7 @@ export default function Section11() {
                 </div>
 
 
-                <div className="w-40 h-80">
+                <div className="w-65 h-80">
                     <h2 className="text-[22px] text-[#343434] font-bold">Information</h2>
 
                     <div className="h-1 w-4 bg-[#F15F25] rounded-2xl">

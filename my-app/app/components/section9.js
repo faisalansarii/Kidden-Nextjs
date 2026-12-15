@@ -23,8 +23,8 @@ export default function Section9() {
 
             <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-bottom-shape.png" className="hidden lg:block absolute top-95"/>
 
-            <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-illustration-01.png" className="absolute h-30 lg:h-70 w-36 lg:w-76 left-50 lg:left-15 bottom-5 z-50"/>
-            <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-illustration-02.png" className="absolute h-30 lg:h-70 w-36 lg:w-76 right-50 lg:right-15 bottom-5 z-50"/>
+            <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-illustration-01.png" className="hidden sm:block absolute h-30 lg:h-70 w-36 lg:w-76 right-50 left-80 md:left-50 lg:left-15 bottom-5 z-50"/>
+            <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-illustration-02.png" className="hidden sm:block absolute h-30 lg:h-70 w-36 lg:w-76 right-80 md:right-50 lg:right-15 bottom-5 z-50"/>
         </div>
     </div>
   );

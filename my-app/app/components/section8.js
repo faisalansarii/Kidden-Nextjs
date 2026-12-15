@@ -48,7 +48,7 @@ export default function Section8() {
     const[timerKey , setTimerKey] = useState(0);
 
     const nextSlide = () => {
-        setCurrentIndex((prev) => (prev + 1) % 4);
+        setCurrentIndex((prev) => (prev + 1));
         setTimerKey((prev) => prev + 1);
     }
 
@@ -70,7 +70,7 @@ export default function Section8() {
 
 
     return (
-        <div className={`${dosis.className} w-full h-540 sm:h-320 md:h-340 lg:h-350 flex justify-center items-center py-20`}>
+        <div className={`${dosis.className} w-full h-540 sm:h-320 md:h-340 lg:h-270 flex justify-center items-center my-15`}>
 
             <div className="flex flex-col mb-20 w-full h-full flex items-center pt-20">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Testimonials!</h4>
