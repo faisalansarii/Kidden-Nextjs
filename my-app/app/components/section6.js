@@ -20,9 +20,9 @@ export default function Section2() {
 
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-[30px]">
-                <div className="h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
+                <div className="group h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
                     <div className="h-80 md:h-68 w-160 md:w-92 rounded-2xl overflow-hidden">
-                        <img className="h-full w-full object-cover scale-105 hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-8-380x250.jpg" />
+                        <img className="h-full w-full object-cover scale-105 group-hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-8-380x250.jpg" />
                     </div>
 
                     <div className="py-2 px-5 rounded-xl bg-[#A4BC2E] absolute top-3 right-3 text-white font-semibold text-[14px]">Education</div>
@@ -43,9 +43,9 @@ export default function Section2() {
                 </div>
 
 
-                <div className="h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
+                <div className="group h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
                     <div className="h-80 md:h-68 w-160 md:w-92 rounded-2xl overflow-hidden">
-                        <img className="h-full w-full object-cover scale-105 hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" />
+                        <img className="h-full w-full object-cover scale-105 group-hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" />
                     </div>
 
                     <div className="py-2 px-5 rounded-xl bg-[#A4BC2E] absolute top-3 right-3 text-white font-semibold text-[14px]">Development</div>
@@ -66,9 +66,9 @@ export default function Section2() {
                 </div>
 
 
-                <div className="h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
+                <div className="group h-120 flex items-center flex-col relative mt-6 mx-4 md:mx-0 overflow-hidden">
                     <div className="h-80 md:h-68 w-160 md:w-92 rounded-2xl overflow-hidden">
-                        <img className="h-full w-full object-cover scale-105 hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" />
+                        <img className="h-full w-full object-cover scale-105 group-hover:translate-x-2 transition-transform duration-800 ease-out" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/post-6-380x250.jpg" />
                     </div>
 
                     <div className="py-2 px-5 rounded-xl bg-[#A4BC2E] absolute top-3 right-3 text-white font-semibold text-[14px]">Classroom</div>
