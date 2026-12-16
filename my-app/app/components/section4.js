@@ -82,18 +82,17 @@ const cardContent = [
 
 export default function Section4() {
 
-    const[currentIndex , setCurrentIndex] = useState(0);
+    const[currentIndex , setCurrentIndex] = useState(2);
     const[timerKey, setTimerKey] = useState(0);
     const[isAnimating , setIsAnimating] = useState(false);
-    const cardsPerView = 3;
-    const cardsToMove = 2;
+    const[disableTransition , setDisableTransition] = useState(false);
 
     const nextSlide = () => {
 
         if(isAnimating) return;
 
         setIsAnimating(true);
-        setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
+        setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)));
         setTimerKey((prev) => prev+1)
         setTimeout(() => {
             setIsAnimating(false);
@@ -105,7 +104,7 @@ export default function Section4() {
         if(isAnimating) return;
 
         setIsAnimating(true);
-        setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2) + 8) % 8);
+        setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2)));
         setTimerKey((prev) => prev+1)
         setTimeout(() => {
             setIsAnimating(false);
@@ -116,8 +115,9 @@ export default function Section4() {
 
     useEffect(() => {
         const timer = setInterval(() => {
+
             setIsAnimating(true);
-            setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
+            setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)));
 
             setTimeout(() => {
                 setIsAnimating(false);
@@ -128,9 +128,32 @@ export default function Section4() {
 
 
         return () => {
-            clearInterval(timer);
+            clearTimeout(timer);
         }
     } , [timerKey]);
+
+
+    useEffect(() => {
+        if(currentIndex === 10 || currentIndex === 0) {
+            
+            const timer = setTimeout(() => {
+                setDisableTransition(true);
+
+                setCurrentIndex(currentIndex === 10 ? 2 : 8);
+
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        setDisableTransition(false);
+                    })
+                })
+            } , 2500);
+            
+            return () => {
+                clearInterval(timer);
+            }
+        }
+
+    } , [currentIndex]);
 
 
   return (
@@ -151,11 +174,11 @@ export default function Section4() {
 
         <div className="relative overflow-hidden mt-12 h-140 w-107 md:w-215 xl:w-320 px-4">
 
-            <div className="flex gap-6 transition-transform duration-2500 ease-in-out"
+            <div className={`flex gap-6 ${disableTransition ? "" : "transition-transform duration-2500 ease-in-out"}`}
                     style={{
-                        transform: `translateX(-${currentIndex * 425}px)`
+                        transform: `translateX(-${currentIndex * 424}px)`
                     }}>
-                {cardContent.map((card, index) => (
+                {[...cardContent.slice(-2) , ...cardContent , ...cardContent.slice(0 , 3)].map((card, index) => (
                     <div key={index} className="w-[400px] h-[530px] md:h-[500px] shrink-0">
                         <Card2
                             img={card.img}
@@ -168,11 +191,11 @@ export default function Section4() {
                 ))}
             </div>
 
-            <button onClick={prevSlide} className={`absolute left-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+            <button disabled={isAnimating} onClick={prevSlide} className={`absolute left-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                 <ArrowLeft size={30} className=""/>
             </button>
             
-            <button onClick={nextSlide} className={`absolute right-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+            <button disabled={isAnimating} onClick={nextSlide} className={`absolute right-0 top-60 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                 <ArrowRight size={30} className=""/>
             </button>
 
@@ -184,11 +207,19 @@ export default function Section4() {
                             <button
                                 key={index}
                                 onClick={() => {
-                                    setCurrentIndex(index);
+                                    if(isAnimating) return;
+
+                                    setIsAnimating(true);
+                                    setCurrentIndex(index + 2);
                                     setTimerKey((prev) => prev + 1);
+
+                                    setTimeout(() => {
+                                        setIsAnimating(false);
+                                    }, 2500);
                                 }}
+                                disabled={isAnimating}
                                 className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 
-                                            ${currentIndex === index
+                                            ${(currentIndex - 2 + 8) % 8 === index
                                                 ? "bg-[#EF6024] shadow-[0_0_0px_4px_rgba(239,96,36,0.45)]"
                                                 : "bg-gray-300"
                                             }`}>

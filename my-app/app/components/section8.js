@@ -79,8 +79,6 @@ export default function Section8() {
     useEffect(() => {
         const timer = setInterval(() => {
 
-            if(isAnimating) return;
-
             setIsAnimating(true);
             setCurrentIndex((prev) => (prev + 1));
 
@@ -160,8 +158,15 @@ export default function Section8() {
                             <button
                                 key={index}
                                 onClick={() => {
+                                    if(isAnimating) return;
+
+                                    setIsAnimating(true);
                                     setCurrentIndex(index+3);
                                     setTimerKey((prev) => prev + 1);
+
+                                    setTimeout(() => {
+                                        setIsAnimating(false);
+                                    } , 2500);
                                 }}
                                 disabled={isAnimating}
                                 className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 
