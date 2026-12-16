@@ -44,16 +44,17 @@ const cardContent = [
 export default function Section8() {
 
 
-    const[currentIndex , setCurrentIndex] = useState(0);
+    const[currentIndex , setCurrentIndex] = useState(3);
     const[timerKey , setTimerKey] = useState(0);
     const[isAnimating , setIsAnimating] = useState(false);
+    const[disableTransition, setDisableTransition] = useState(false);
 
     const nextSlide = () => {
 
-        if(isAnimating) return
+        if(isAnimating) return;
 
         setIsAnimating(true);
-        setCurrentIndex((prev) => (prev + 1) % 4);
+        setCurrentIndex((prev) => (prev + 1));
         setTimerKey((prev) => prev + 1);
 
         setTimeout(() => {
@@ -63,10 +64,10 @@ export default function Section8() {
 
     const prevSlide = () => {
 
-        if(isAnimating) return
+        if(isAnimating) return;
 
         setIsAnimating(true);
-        setCurrentIndex((prev) => (prev - 1 + 4) % 4);
+        setCurrentIndex((prev) => (prev - 1));
         setTimerKey((prev) => prev + 1);
 
         setTimeout(() => {
@@ -77,8 +78,11 @@ export default function Section8() {
 
     useEffect(() => {
         const timer = setInterval(() => {
+
+            if(isAnimating) return;
+
             setIsAnimating(true);
-            setCurrentIndex((prev) => (prev + 1) % 4);
+            setCurrentIndex((prev) => (prev + 1));
 
             setTimeout(() => {
                 setIsAnimating(false);
@@ -92,8 +96,29 @@ export default function Section8() {
     } , [timerKey]);
 
 
+    useEffect(() => {
+        if (currentIndex === 7 || currentIndex === 2) {
+
+            const timer = setTimeout(() => {
+                setDisableTransition(true);
+
+                setCurrentIndex(currentIndex === 7 ? 3 : 6);
+
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        setDisableTransition(false);
+                    });
+                });
+
+            }, 2500);
+
+            return () => clearTimeout(timer);
+        }
+    }, [currentIndex]);
+
+
     return (
-        <div className={`${dosis.className} w-full h-540 sm:h-320 md:h-340 lg:h-270 flex justify-center items-center my-15`}>
+        <div className={`${dosis.className} w-full h-240 flex justify-center items-center my-15`}>
 
             <div className="flex flex-col mb-20 w-full h-full flex items-center pt-20">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Testimonials!</h4>
@@ -101,14 +126,14 @@ export default function Section8() {
                 <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
 
 
-                <div className="relative overflow-hidden h-140 mt-6 w-106 md:w-208 xl:w-309 px-4">
+                <div className="relative overflow-hidden h-140 mt-6 w-106 md:w-208 xl:w-307 px-4">
 
-                    <div className="flex gap-6 py-3 px-2 transition-transform duration-2500 ease-in-out"
+                    <div className={`flex gap-6 py-3 px-2 ${ disableTransition ? "" : "transition-transform duration-2500 ease-in-out" }`}
                             style={{
-                                transform : `translateX(-${currentIndex * 405}px)`
+                                transform : `translateX(-${currentIndex * 404}px)`
                             }}>
 
-                        {cardContent.map((card , index) => (
+                        {[...cardContent.slice(-3) , ...cardContent , ...cardContent.slice(0 , 3)].map((card , index) => (
 
                             <div key={index} className="shrink-0">
                                 <Card3
@@ -122,11 +147,11 @@ export default function Section8() {
                     </div>
 
 
-                    <button onClick={prevSlide} className={`absolute left-2 top-45 z-100 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+                    <button disabled={isAnimating} onClick={prevSlide} className={`absolute left-2 top-45 z-100 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                         <ArrowLeft size={30} className=""/>
                     </button>
                                 
-                    <button onClick={nextSlide} className={`absolute right-2 top-45 z-100 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
+                    <button disabled={isAnimating} onClick={nextSlide} className={`absolute right-2 top-45 z-100 h-12 w-12 rounded-2xl cursor-pointer flex items-center justify-center bg-white duration-400 hover:bg-[#F9B001] text-black hover:text-white`}>
                         <ArrowRight size={30} className=""/>
                     </button>
 
@@ -135,11 +160,12 @@ export default function Section8() {
                             <button
                                 key={index}
                                 onClick={() => {
-                                    setCurrentIndex(index);
+                                    setCurrentIndex(index+3);
                                     setTimerKey((prev) => prev + 1);
                                 }}
+                                disabled={isAnimating}
                                 className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 
-                                    ${currentIndex === index
+                                    ${(currentIndex - 3 + 4) % 4 === index
                                         ? "bg-[#EF6024] shadow-[0_0_0px_4px_rgba(239,96,36,0.45)]"
                                         : "bg-gray-300"
                                     }`} />
