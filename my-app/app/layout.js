@@ -48,7 +48,17 @@ export default function RootLayout({ children }) {
               </div>
 
               <div className="flex flex-row gap-6 items-center">
-                  <button className="hidden lg:block text-[15px] text-white font-bold bg-[#EF6024] h-11 w-36 rounded-xl cursor-pointer">Online Admission</button>
+                  <a href="#"
+                    className="group relative overflow-hidden hidden lg:flex 
+                    h-11 w-36 items-center justify-center rounded-xl
+                    bg-[#EF6024] text-[15px] font-bold text-white">
+
+                    <span className="absolute -inset-x-3 inset-y-0 translate-y-full bg-[#F9B001] transition-transform duration-500 group-hover:translate-y-0"></span>
+
+                    <span className="relative z-10">
+                      Online Admission
+                    </span>
+                  </a>
                   <Menu></Menu>
               </div>
           </div>

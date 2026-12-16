@@ -2,7 +2,7 @@
 
 import { Dosis } from 'next/font/google';
 import Card2 from "./card2.js"
-import { useState , useEffect } from 'react';
+import { useState , useEffect , useRef } from 'react';
 import { ArrowRight , ArrowLeft } from 'lucide-react';
 
 
@@ -82,6 +82,13 @@ const cardContent = [
 
 export default function Section4() {
 
+    const startX = useRef(0);
+    const dragX = useRef(0);
+    const isDragging = useRef(false);
+    const trackRef = useRef(null);
+    const currentTranslate = useRef(0);
+
+
     const[currentIndex , setCurrentIndex] = useState(2);
     const[timerKey, setTimerKey] = useState(0);
     const[isAnimating , setIsAnimating] = useState(false);
@@ -110,6 +117,67 @@ export default function Section4() {
             setIsAnimating(false);
         }, 2500);
     }
+
+
+
+    const handleDragStart = (e) => {
+        if (isAnimating) return;
+        if (e.target.closest("button, a")) return;
+
+        isDragging.current = true;
+        startX.current = e.clientX;
+        dragX.current = 0;
+
+        currentTranslate.current = currentIndex * 424;
+
+        trackRef.current.style.transition = "none";
+    };
+
+    const handleDragMove = (e) => {
+        if (!isDragging.current) return;
+
+        const distance = e.clientX - startX.current;
+
+        const maxDrag = 424;
+
+        const limitedDistance = Math.max(
+            -maxDrag,
+            Math.min(maxDrag, distance)
+        );
+
+        dragX.current = limitedDistance;
+
+        trackRef.current.style.transform =
+            `translateX(-${currentTranslate.current - limitedDistance}px)`;
+    };
+
+    const handleDragEnd = () => {
+        if (!isDragging.current) return;
+
+        isDragging.current = false;
+
+        const distance = dragX.current;
+        const step = window.innerWidth < 768 ? 1 : 2;
+
+        dragX.current = 0;
+
+    if (Math.abs(distance) > 80) {
+        trackRef.current.style.transition = "transform 2500ms ease-in-out";
+
+        if (distance < 0) {
+            nextSlide();
+        } else {
+            prevSlide();
+        }
+    } 
+    else {
+            trackRef.current.style.transition =
+                "transform 500ms ease-out";
+
+            trackRef.current.style.transform =
+                `translateX(-${currentIndex * 424}px)`;
+        }
+    };
 
 
 
@@ -156,6 +224,7 @@ export default function Section4() {
     } , [currentIndex]);
 
 
+
   return (
     <div className={`${dosis.className} flex flex-col items-center justify-center w-full py-20 px-4 bg-white`}>
         <div className="w-fit grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-2 sm:gap-4 md:gap-14 xl:gap-16 md:mx-auto">
@@ -172,9 +241,13 @@ export default function Section4() {
         </div>
 
 
-        <div className="relative overflow-hidden mt-12 h-140 w-107 md:w-215 xl:w-320 px-4">
+        <div className="relative overflow-hidden mt-12 h-140 w-107 md:w-215 xl:w-320 px-4 select-none"
+                onPointerDown={handleDragStart}
+                onPointerMove={handleDragMove}
+                onPointerUp={handleDragEnd}
+                onPointerLeave={handleDragEnd}>
 
-            <div className={`flex gap-6 ${disableTransition ? "" : "transition-transform duration-2500 ease-in-out"}`}
+            <div ref={trackRef} className={`flex gap-6 ${disableTransition ? "" : "transition-transform duration-2500 ease-in-out"}`}
                     style={{
                         transform: `translateX(-${currentIndex * 424}px)`
                     }}>
