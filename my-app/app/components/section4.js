@@ -84,25 +84,48 @@ export default function Section4() {
 
     const[currentIndex , setCurrentIndex] = useState(0);
     const[timerKey, setTimerKey] = useState(0);
+    const[isAnimating , setIsAnimating] = useState(false);
     const cardsPerView = 3;
     const cardsToMove = 2;
 
     const nextSlide = () => {
+
+        if(isAnimating) return;
+
+        setIsAnimating(true);
         setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
         setTimerKey((prev) => prev+1)
+        setTimeout(() => {
+            setIsAnimating(false);
+        }, 2500);
     }
 
     const prevSlide = () => {
+
+        if(isAnimating) return;
+
+        setIsAnimating(true);
         setCurrentIndex((prev) => (prev - (window.innerWidth < 768 ? 1 : 2) + 8) % 8);
         setTimerKey((prev) => prev+1)
+        setTimeout(() => {
+            setIsAnimating(false);
+        }, 2500);
     }
 
 
 
     useEffect(() => {
         const timer = setInterval(() => {
+            setIsAnimating(true);
             setCurrentIndex((prev) => (prev + (window.innerWidth < 768 ? 1 : 2)) % 8);
+
+            setTimeout(() => {
+                setIsAnimating(false);
+            }, 2500);
+
         } , 6000);
+
+
 
         return () => {
             clearInterval(timer);
@@ -154,7 +177,7 @@ export default function Section4() {
             </button>
 
 
-            <div className="hidden md:block flex justify-center gap-2 mt-10">
+            <div className="hidden md:flex justify-center gap-2 mt-10">
                 {cardContent.map((card , index) => {
                     if(index%2 == 0) {
                         return (

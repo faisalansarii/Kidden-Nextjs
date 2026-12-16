@@ -46,21 +46,44 @@ export default function Section8() {
 
     const[currentIndex , setCurrentIndex] = useState(0);
     const[timerKey , setTimerKey] = useState(0);
+    const[isAnimating , setIsAnimating] = useState(false);
 
     const nextSlide = () => {
+
+        if(isAnimating) return
+
+        setIsAnimating(true);
         setCurrentIndex((prev) => (prev + 1) % 4);
         setTimerKey((prev) => prev + 1);
+
+        setTimeout(() => {
+            setIsAnimating(false);
+        } , 2500);
     }
 
     const prevSlide = () => {
+
+        if(isAnimating) return
+
+        setIsAnimating(true);
         setCurrentIndex((prev) => (prev - 1 + 4) % 4);
         setTimerKey((prev) => prev + 1);
+
+        setTimeout(() => {
+            setIsAnimating(false);
+        } , 2500);
     }
 
 
     useEffect(() => {
         const timer = setInterval(() => {
+            setIsAnimating(true);
             setCurrentIndex((prev) => (prev + 1) % 4);
+
+            setTimeout(() => {
+                setIsAnimating(false);
+            } , 2500);
+
         } , 5500);
 
         return() => {
