@@ -32,7 +32,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$69.00</span>
-                        <h3 className="text-[#343434] text-[26px] font-bold">Garden Party</h3>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Garden Party</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>
@@ -55,7 +55,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$59.00</span>
-                        <h3 className="text-[#343434] text-[26px] font-bold">Nature Adventures</h3>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Nature Adventures</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>
@@ -78,7 +78,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$49.00</span>
-                        <h3 className="text-[#343434] text-[26px] font-bold">Summer Camp</h3>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Summer Camp</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>

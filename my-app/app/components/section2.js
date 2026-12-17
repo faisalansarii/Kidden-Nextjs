@@ -38,7 +38,21 @@ export default function Section2() {
 
 
                     <div className="flex flex-row gap-6 sm:gap-15">
-                        <button className="text-white font-semibold bg-[#EF6024] h-13 w-40 rounded-xl cursor-pointer">More About Us!</button>
+                       
+                        <a href="#"
+                            className="group relative overflow-hidden hidden lg:flex 
+                            h-13 w-40 items-center justify-center rounded-xl
+                            bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
+
+                            <span className="relative z-10">More About Us!</span>
+
+                            <div className="flex absolute -inset-x-4 inset-y-0">
+                                <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-0 group-hover:-translate-y-4"></span>
+                                <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-100 group-hover:-translate-y-4"></span>
+                                <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
+                                <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
+                            </div>
+                        </a>
                         
                         <div className="flex gap-3">
                             <PhoneCall size={40} className="mt-2 text-[#EF6024]"/>

@@ -39,25 +39,28 @@ export default function RootLayout({ children }) {
               <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/logo.png" alt="Logo" className="w-28 h-12"/>
 
               <div className={`${dosis.className} hidden lg:flex flex-row gap-7 text-lg font-semibold px-20`}>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Home</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Pages</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Programs</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Events</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Blog</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-200">Contact</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Home</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Pages</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Programs</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Events</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Blog</p>
+                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Contact</p>
               </div>
 
               <div className="flex flex-row gap-6 items-center">
                   <a href="#"
                     className="group relative overflow-hidden hidden lg:flex 
-                    h-11 w-36 items-center justify-center rounded-xl
-                    bg-[#EF6024] text-[15px] font-bold text-white">
+                    h-13 w-37 items-center justify-center rounded-xl
+                    bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 
-                    <span className="absolute -inset-x-3 inset-y-0 translate-y-full bg-[#F9B001] transition-transform duration-500 group-hover:translate-y-0"></span>
+                    <span className="relative z-10">Online Admission</span>
 
-                    <span className="relative z-10">
-                      Online Admission
-                    </span>
+                    <div className="flex absolute -inset-x-4 inset-y-0">
+                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-0 group-hover:-translate-y-4"></span>
+                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-100 group-hover:-translate-y-4"></span>
+                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
+                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
+                    </div>
                   </a>
                   <Menu></Menu>
               </div>

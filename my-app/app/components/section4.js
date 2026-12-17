@@ -239,7 +239,21 @@ export default function Section4() {
 
             <div className="w-full md:w-fit">
                 <p className="md:mt-6 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap w-full md:w-fit">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
-                <button className="text-white font-semibold bg-[#EF6024] h-13 w-40 rounded-xl cursor-pointer">View All Programs</button>
+                
+                <a href="#"
+                  className="group relative overflow-hidden hidden lg:flex 
+                  h-13 w-42 items-center justify-center rounded-xl
+                  bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
+
+                    <span className="relative z-10">View All Programs</span>
+
+                    <div className="flex absolute -inset-x-4 inset-y-0">
+                        <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-0 group-hover:-translate-y-4"></span>
+                        <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-100 group-hover:-translate-y-4"></span>
+                        <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
+                        <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
+                    </div>
+                </a>
             </div>
 
         </div>
