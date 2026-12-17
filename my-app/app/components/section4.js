@@ -138,7 +138,8 @@ export default function Section4() {
 
         const distance = e.clientX - startX.current;
 
-        const maxDrag = 424;
+        const step = window.innerWidth < 768 ? 1 : 2;
+        const maxDrag = (step+1) * 424;
 
         const limitedDistance = Math.max(
             -maxDrag,
@@ -172,7 +173,7 @@ export default function Section4() {
     } 
     else {
             trackRef.current.style.transition =
-                "transform 500ms ease-out";
+                "transform 2500ms ease-in-out";
 
             trackRef.current.style.transform =
                 `translateX(-${currentIndex * 424}px)`;
@@ -205,12 +206,15 @@ export default function Section4() {
         if(currentIndex === 10 || currentIndex === 0) {
             
             const timer = setTimeout(() => {
+
+                trackRef.current.style.transition = "none";
                 setDisableTransition(true);
 
                 setCurrentIndex(currentIndex === 10 ? 2 : 8);
 
                 requestAnimationFrame(() => {
                     requestAnimationFrame(() => {
+                        trackRef.current.style.transition = "transform 2500ms ease-in-out";
                         setDisableTransition(false);
                     })
                 })

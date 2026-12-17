@@ -9,14 +9,14 @@ const dosis = Dosis({
 export default function Card3({bgImg , faceImg , name , designation}) {
     
     return(
-        <div className={`${dosis.className} relative`}>
-            <img src={bgImg} className="h-115 w-95" />
+        <div className={`${dosis.className} relative select-none`}>
+            <img draggable={false} src={bgImg} className="h-115 w-95" />
 
 
             <div className="absolute z-50 top-6 px-10 py-4">
 
                 <div className="flex items-center gap-5 w-fit">
-                    <img src={faceImg} className="h-20 w-20 shrink-0 object-cover rounded-full" />
+                    <img draggable={false} src={faceImg} className="h-20 w-20 shrink-0 object-cover rounded-full select-none" />
                     <div>
                         <p className="font-bold text-[#343434] text-[22px] whitespace-nowrap">{name}</p>
                         <h4 className="text-[16px] text-[#F15F25] font-bold">{designation}</h4>

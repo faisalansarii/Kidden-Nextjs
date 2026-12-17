@@ -1,6 +1,6 @@
 "use client"
 
-import { useState , useEffect } from 'react';
+import { useState , useEffect , useRef } from 'react';
 import { Dosis } from 'next/font/google';
 import { ArrowRight , ArrowLeft } from 'lucide-react';
 
@@ -43,6 +43,12 @@ const cardContent = [
 
 export default function Section8() {
 
+    const startX = useRef(0);
+    const dragX = useRef(0);
+    const isDragging = useRef(false);
+    const trackRef = useRef(null);
+    const currentTranslate = useRef(0);
+
 
     const[currentIndex , setCurrentIndex] = useState(3);
     const[timerKey , setTimerKey] = useState(0);
@@ -76,6 +82,68 @@ export default function Section8() {
     }
 
 
+
+        const handleDragStart = (e) => {
+        if (isAnimating) return;
+        if (e.target.closest("button, a")) return;
+
+        isDragging.current = true;
+        startX.current = e.clientX;
+        dragX.current = 0;
+
+        currentTranslate.current = currentIndex * 404;
+
+        trackRef.current.style.transition = "none";
+    };
+
+    const handleDragMove = (e) => {
+        if (!isDragging.current) return;
+
+        const distance = e.clientX - startX.current;
+
+        const maxDrag = 3 * 404;
+
+        const limitedDistance = Math.max(
+            -maxDrag,
+            Math.min(maxDrag, distance)
+        );
+
+        dragX.current = limitedDistance;
+
+        trackRef.current.style.transform =
+            `translateX(-${currentTranslate.current - limitedDistance}px)`;
+    };
+
+    const handleDragEnd = () => {
+        if (!isDragging.current) return;
+
+        isDragging.current = false;
+
+        const distance = dragX.current;
+        const step = window.innerWidth < 768 ? 1 : 2;
+
+        dragX.current = 0;
+
+    if (Math.abs(distance) > 80) {
+        trackRef.current.style.transition = "transform 2000ms ease-in-out";
+
+        if (distance < 0) {
+            nextSlide();
+        } else {
+            prevSlide();
+        }
+    } 
+    else {
+            trackRef.current.style.transition =
+                "transform 2000ms ease-in-out";
+
+            trackRef.current.style.transform =
+                `translateX(-${currentIndex * 404}px)`;
+        }
+    };
+
+
+
     useEffect(() => {
         const timer = setInterval(() => {
 
@@ -98,17 +166,20 @@ export default function Section8() {
         if (currentIndex === 7 || currentIndex === 2) {
 
             const timer = setTimeout(() => {
+
+                trackRef.current.style.transition = "none";
                 setDisableTransition(true);
 
                 setCurrentIndex(currentIndex === 7 ? 3 : 6);
 
                 requestAnimationFrame(() => {
                     requestAnimationFrame(() => {
+                        trackRef.current.style.transition = "";
                         setDisableTransition(false);
                     });
                 });
 
-            }, 2500);
+            }, 2000);
 
             return () => clearTimeout(timer);
         }
@@ -124,9 +195,13 @@ export default function Section8() {
                 <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
 
 
-                <div className="relative overflow-hidden h-140 mt-6 w-106 md:w-208 xl:w-307 px-4">
+                <div className="relative overflow-hidden h-140 mt-6 w-106 md:w-208 xl:w-307 px-4"
+                        onPointerDown={handleDragStart}
+                        onPointerMove={handleDragMove}
+                        onPointerUp={handleDragEnd}
+                        onPointerLeave={handleDragEnd}>
 
-                    <div className={`flex gap-6 py-3 px-2 ${ disableTransition ? "" : "transition-transform duration-2500 ease-in-out" }`}
+                    <div ref={trackRef} className={`flex gap-6 py-3 px-2 ${ disableTransition ? "" : "transition-transform duration-2000 ease-in-out" }`}
                             style={{
                                 transform : `translateX(-${currentIndex * 404}px)`
                             }}>
