@@ -12,10 +12,10 @@ export default function Section11() {
         <div className={`${dosis.className} w-full border-t border-t-black/15 py-15 px-6`}>
 
             
-            <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[0.8fr_0.6fr_0.7fr_0.8fr] gap-10 justify-items-center items-start">
+            <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[0.8fr_0.6fr_0.7fr_0.8fr] gap-10 justify-items-center items-start pl-10 sm:pl-0">
 
                 
-                <div className="h-80 w-65">
+                <div className="h-60 w-65">
                     <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/logo.png" alt="Logo" className="w-40 h-18"/>
                     <p className="text-[18px] text-[#5F5F5F] mt-8">Kindden is an early childhood education school where all children, typically aged 4 to 6, begin their learning journey.</p>
                 </div>

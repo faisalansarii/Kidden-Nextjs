@@ -7,7 +7,7 @@ const dosis = Dosis({
 export default function Section5() {
 
     return (
-            <div className={`${dosis.className} relative bg-[#F0EFEB] w-full h-260 lg:h-210 flex flex-col lg:flex-row gap-12 lg:gap-6 justify-center lg:items-center py-20`}>
+            <div className={`${dosis.className} relative bg-[#F0EFEB] w-full h-280 lg:h-210 flex flex-col lg:flex-row gap-12 lg:gap-6 justify-center lg:items-center py-20 overflow-x-hidden`}>
                 <img className="absolute top-2 right-0 h-45 hidden lg:block" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/snake.png" />
                 <div className="flex self-center relative h-fit w-fit">
                     <img className="h-130 xl:h-150 w-110 xl:w-130" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/about-boy.png"/>
@@ -36,7 +36,7 @@ export default function Section5() {
 
 
                     <a href="#"
-                        className="group relative overflow-hidden hidden lg:flex 
+                        className="group relative overflow-hidden flex 
                         h-13 w-40 items-center justify-center rounded-xl
                         bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 

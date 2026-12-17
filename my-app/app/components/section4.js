@@ -230,7 +230,7 @@ export default function Section4() {
 
 
   return (
-    <div className={`${dosis.className} flex flex-col items-center justify-center w-full py-20 px-4 bg-white`}>
+    <div className={`${dosis.className} flex flex-col items-center justify-center w-full py-20 px-4 bg-white overflow-x-hidden`}>
         <div className="w-fit grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-2 sm:gap-4 md:gap-14 xl:gap-16 md:mx-auto">
             <div className="w-full md:w-fit">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px] w-full md:w-fit">Learning Is An Adventure!</h4>
@@ -238,10 +238,10 @@ export default function Section4() {
             </div>
 
             <div className="w-full md:w-fit">
-                <p className="md:mt-6 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap w-full md:w-fit">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
+                <p className="md:mt-6 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] w-full md:w-fit">Kindergarten is an early childhood educational environment where most <br className="hidden min-[420px]:block" />young children engage in foundational learning experiences.</p>
                 
                 <a href="#"
-                  className="group relative overflow-hidden hidden lg:flex 
+                  className="group relative overflow-hidden flex 
                   h-13 w-42 items-center justify-center rounded-xl
                   bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 

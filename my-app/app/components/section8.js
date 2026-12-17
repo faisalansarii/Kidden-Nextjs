@@ -187,7 +187,7 @@ export default function Section8() {
 
 
     return (
-        <div className={`${dosis.className} w-full h-240 flex justify-center items-center my-15`}>
+        <div className={`${dosis.className} w-full h-240 flex justify-center items-center my-15 overflow-hidden`}>
 
             <div className="flex flex-col mb-20 w-full h-full flex items-center pt-20">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Testimonials!</h4>
@@ -241,7 +241,7 @@ export default function Section8() {
 
                                     setTimeout(() => {
                                         setIsAnimating(false);
-                                    } , 2500);
+                                    } , 2000);
                                 }}
                                 disabled={isAnimating}
                                 className={`h-2 w-2 rounded-full cursor-pointer transition-all duration-500 

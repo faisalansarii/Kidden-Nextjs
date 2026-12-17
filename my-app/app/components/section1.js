@@ -14,22 +14,22 @@ export default function Section1() {
                     className="absolute bg-[#FFE39F]" />
 
             <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-bottom-shape-01.png" 
-                    className="absolute" />
+                    className="absolute bottom-5 md:bottom-7 lg:bottom-15 w-full" />
 
             <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-bottom-shape-02.png" 
-                    className="z-30 absolute bottom-0 h-[70%] object-cover" />
+                    className="z-30 absolute bottom-0 h-[50%] md:h-[60%] lg:h-[70%] object-cover" />
 
 
 
 
-            <div className="z-50 flex flex-col justify-center h-full w-fit xl:w-140 h-full ml-20">
+            <div className="z-50 flex flex-col justify-center h-full w-fit xl:w-140 h-full ml-2 sm:ml-20">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px] w-fit xl:w-full">Learning Is An Adventure!</h4>
                 <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[68px] font-bold leading-[50px] xl:leading-[72px] mb-[20px] whitespace-nowrap tracking-[-1px] w-fit xl:w-full">Where Every Child<br/> Plays To Learn!</h2>
                 <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl font-semibold mb-[30px] lg:w-110 xl:w-full">Kindergarten is an early childhood educational environment where most young children engage in learning experiences.</p>
 
 
                 <a href="#"
-                  className="group relative overflow-hidden hidden lg:flex 
+                  className="group relative overflow-hidden flex 
                   h-13 w-40 items-center justify-center rounded-xl
                   bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 

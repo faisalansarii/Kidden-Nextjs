@@ -10,7 +10,7 @@ const dosis = Dosis({
 export default function Section2() {
 
     return (
-        <div className={`${dosis.className} relative flex flex-col w-full h-480 md:h-360 lg:h-230 flex items-center pt-25`}>
+        <div className={`${dosis.className} relative flex flex-col w-full h-480 md:h-360 lg:h-230 flex items-center pt-25 overflow-x-hidden`}>
             <img className="hidden md:block absolute top-25 left-0 h-20 xl:h-30" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/tree-doth.png" />
             <img className="hidden md:block absolute top-20 right-0 h-50 xl:h-60" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/black-cat.png" />
 
@@ -32,7 +32,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$69.00</span>
-                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Garden Party</a>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-3 underline-offset-3 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Garden Party</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>
@@ -55,7 +55,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$59.00</span>
-                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Nature Adventures</a>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-3 underline-offset-3 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Nature Adventures</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>
@@ -78,7 +78,7 @@ export default function Section2() {
                         <div className="bg-[#F9B001] text-center h-20 w-14 rounded-xl absolute bottom-54 right-8 text-white flex flex-col font-bold text-[32px]"><span className="bg-[#F15F25] h-8 w-full rounded-t-xl text-[15px] flex justify-center items-center">JAN</span>01</div>
 
                         <span className="text-[#F15F25] text-[16px] font-bold">$49.00</span>
-                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Summer Camp</a>
+                        <a href="#" className="text-[#343434] text-[26px] font-bold underline decoration-3 underline-offset-3 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Summer Camp</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">Join us for a delightful day of fun and learning at our annual Little Learners Day! This special event...</p>
                         <p className="text-[#343434] text-[16px] mt-[15px] mb-[10px] font-bold"><span className=" text-[#F15F25] text-[16px]">Venue :</span> Mellow Function Rooms</p>
                     </div>

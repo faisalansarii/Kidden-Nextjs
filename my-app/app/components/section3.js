@@ -9,11 +9,11 @@ const dosis = Dosis({
 export default function Section2() {
 
     return (
-            <div className={`${dosis.className} relative flex flex-col w-full h-550 sm:h-530 md:h-370 lg:h-250 flex items-center pt-20 bg-[#F0EFEB]`}>
+            <div className={`${dosis.className} relative flex flex-col w-full h-550 sm:h-530 md:h-370 lg:h-250 flex items-center pt-20 bg-[#F0EFEB] overflow-x-hidden`}>
                 <img className="hidden md:block absolute top-12 right-0 h-50" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/monkey.png" />
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Learning Is An Adventure!</h4>
                 <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap text-center ">Enrol Your Child In<br/>A Session Now!</h2>
-                <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl  mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
+                <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl px-2 sm:px-0 mb-[30px] text-center">Kindergarten is an early childhood educational environment where most <br className="hidden min-[420px]:block" />young children engage in foundational learning experiences.</p>
 
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 xl:gap-6 mt-10">

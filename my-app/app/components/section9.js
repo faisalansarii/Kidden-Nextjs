@@ -11,7 +11,7 @@ export default function Section9() {
 
 
   return (
-    <div className={`${dosis.className} w-full h-full flex items-center justify-center mt-30 mb-10 relative`}>
+    <div className={`${dosis.className} w-full h-full flex items-center justify-center mt-30 mb-10 relative overflow-x-hidden`}>
 
         <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-background.jpg" className="h-130 w-300" />
         
@@ -21,7 +21,7 @@ export default function Section9() {
             <p className="z-50 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment<br/> where most young children engage in foundational</p>
 
             <a href="#"
-                className="group relative overflow-hidden hidden lg:flex 
+                className="group relative overflow-hidden flex 
                 h-13 w-48 items-center justify-center rounded-xl z-50
                 bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 
