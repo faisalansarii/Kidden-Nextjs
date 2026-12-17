@@ -11,9 +11,9 @@ export default function Section9() {
 
 
   return (
-    <div className={`${dosis.className} w-full h-full flex items-center justify-center mt-30 mb-10 relative overflow-x-hidden`}>
+    <div className={`${dosis.className} w-full h-full flex items-center justify-center mt-25 mb-10 relative overflow-x-hidden`}>
 
-        <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-background.jpg" className="h-130 w-300" />
+        <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-background.jpg" className="h-150 w-300 object-cover" />
         
         <div className="absolute flex flex-col items-center justify-center h-130 w-300">
             <h4 className="z-50 text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Learning Is An Adventure!</h4>
