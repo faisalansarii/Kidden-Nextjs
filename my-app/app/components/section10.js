@@ -34,7 +34,7 @@ export default function Section10() {
 
                         <a href="#" className="text-[#343434] text-[24px] font-bold tracking-[-1px] underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Discovering The Joys Of Child Kindergarten...</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">The digital landscape is vast and changing, presenting for businesses. From social media platforms...</p>
-                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group">Read More<ArrowRight className="ml-1 group-hover:translate-x-1 duration-300" /></a>
+                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group/arrow">Read More<ArrowRight className="ml-1 group-hover/arrow:translate-x-1 duration-300" /></a>
                     </div>
 
                     <div className={`h-12 w-12 rounded-2xl cursor-pointer absolute top-99 flex items-center justify-center`}>
@@ -58,7 +58,7 @@ export default function Section10() {
 
                         <a href="#" className="text-[#343434] text-[24px] font-bold tracking-[-1px] underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Kindergarten: Learning And  Play Come Toget...</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">The digital landscape is vast and changing, presenting for businesses. From social media platforms...</p>
-                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group">Read More<ArrowRight className="ml-1 group-hover:translate-x-1 duration-300" /></a>
+                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group/arrow">Read More<ArrowRight className="ml-1 group-hover/arrow:translate-x-1 duration-300" /></a>
 
                     </div>
 
@@ -83,7 +83,7 @@ export default function Section10() {
                         
                         <a href="#" className="text-[#343434] text-[24px] font-bold tracking-[-1px] underline decoration-2 underline-offset-2 decoration-transparent hover:decoration-[#EF6024] transition-all duration-600">Creating Friendships And Memories In Schoo...</a>
                         <p className="text-[#5F5F5F] text-lg text-[18px] mt-[10px]">The digital landscape is vast and changing, presenting for businesses. From social media platforms...</p>
-                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group">Read More<ArrowRight className="ml-1 group-hover:translate-x-1 duration-300" /></a>
+                        <a href="#" className="text-[#343434] text-[16px] mt-[15px] font-semibold flex hover:text-[#F15F25] duration-300 group/arrow">Read More<ArrowRight className="ml-1 group-hover/arrow:translate-x-1 duration-300" /></a>
                     </div>
 
                     <div className={`h-12 w-12 rounded-2xl cursor-pointer absolute top-99 flex items-center justify-center`}>
