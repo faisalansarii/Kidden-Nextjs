@@ -231,7 +231,7 @@ export default function Section4() {
 
   return (
     <div className={`${dosis.className} flex flex-col items-center justify-center w-full py-20 px-4 bg-white overflow-x-hidden`}>
-        <div className="w-fit grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-2 sm:gap-4 md:gap-14 xl:gap-16 md:mx-auto">
+        <div data-reveal="slideUp" className="w-fit grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-2 sm:gap-4 md:gap-14 xl:gap-16 md:mx-auto">
             <div className="w-full md:w-fit">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px] w-full md:w-fit">Learning Is An Adventure!</h4>
                 <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] w-full md:w-fit font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap">Guiding Little Feet<br/> on Big Journeys!</h2>

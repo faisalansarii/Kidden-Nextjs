@@ -4,6 +4,8 @@ import "./globals.css";
 import Menu from "./components/menuBtn.js";
 import { Dosis } from 'next/font/google';
 
+import ScrollAnimations from "./ScrollAnimations.js";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -33,6 +35,10 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col overflow-x-hidden">
+
+        <ScrollAnimations />
+
+        <div className="bg-white h-screen w-screen fixed inset-0 z-9999 animate-[pageReveal_0.6s_ease-out_both]"></div>
         
         <div className="w-screen flex justify-center sticky top-0 z-100 shadow-sm bg-white">
           <div className={`${dosis.className} w-300 text-black flex items-center justify-between px-12 lg:px-6 xl:px-20 2xl:px-0 py-3 h-23 bg-white`}>

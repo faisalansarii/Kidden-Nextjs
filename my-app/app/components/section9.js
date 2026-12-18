@@ -16,11 +16,11 @@ export default function Section9() {
         <img src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/cta-background.jpg" className="h-150 w-300 object-cover" />
         
         <div className="absolute flex flex-col items-center justify-center h-130 w-300">
-            <h4 className="z-50 text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Learning Is An Adventure!</h4>
-            <h2 className="z-50 text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap text-center">Where Learning Is<br/>An Adventure!</h2>
-            <p className="z-50 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment<br/> where most young children engage in foundational</p>
+            <h4 data-reveal="slideUp" className="z-50 text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Learning Is An Adventure!</h4>
+            <h2 data-reveal="slideUp" className="z-50 text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap text-center">Where Learning Is<br/>An Adventure!</h2>
+            <p data-reveal="slideUp" className="z-50 text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment<br/> where most young children engage in foundational</p>
 
-            <a href="#"
+            <a data-reveal="slideUp" href="#"
                 className="group relative overflow-hidden flex 
                 h-13 w-48 items-center justify-center rounded-xl z-50
                 bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">

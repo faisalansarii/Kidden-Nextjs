@@ -190,9 +190,9 @@ export default function Section8() {
         <div className={`${dosis.className} w-full h-240 flex justify-center items-center my-15 overflow-hidden`}>
 
             <div className="flex flex-col mb-20 w-full h-full flex items-center pt-20">
-                <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Testimonials!</h4>
-                <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap text-center">What Do Parents<br/>Say About Us!</h2>
-                <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
+                <h4 data-reveal="slideUp" className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Testimonials!</h4>
+                <h2 data-reveal="slideUp" className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] whitespace-nowrap text-center">What Do Parents<br/>Say About Us!</h2>
+                <p data-reveal="slideUp" className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl mb-[30px] whitespace-nowrap text-center">Kindergarten is an early childhood educational environment where most <br/>young children engage in foundational learning experiences.</p>
 
 
                 <div className="relative overflow-hidden h-140 mt-6 w-106 md:w-208 xl:w-307 px-4"

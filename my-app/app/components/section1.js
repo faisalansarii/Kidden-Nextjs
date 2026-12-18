@@ -22,7 +22,7 @@ export default function Section1() {
 
 
 
-            <div className="z-50 flex flex-col justify-center h-full w-fit xl:w-140 h-full ml-2 sm:ml-20 animate-[heroSlideUp_2s_ease-out_both]">
+            <div data-reveal="slideUp" className="z-50 flex flex-col justify-center h-full w-fit xl:w-140 h-full ml-2 sm:ml-20">
                 <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px] w-fit xl:w-full">Learning Is An Adventure!</h4>
                 <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[68px] font-bold leading-[50px] xl:leading-[72px] mb-[20px] whitespace-nowrap tracking-[-1px] w-fit xl:w-full">Where Every Child<br/> Plays To Learn!</h2>
                 <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl font-semibold mb-[30px] lg:w-110 xl:w-full">Kindergarten is an early childhood educational environment where most young children engage in learning experiences.</p>
@@ -45,10 +45,10 @@ export default function Section1() {
             </div>
 
             <div className="z-20 hidden lg:block relative mt-20 ml-20 w-110 xl:w-150 2xl:w-180">
-                <img className="h-90 xl:h-120 2xl:h-150 animate-[heroBoy_2s_ease-out_both]" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-boy.png"/>
-                <img className="h-40 xl:h-60 2xl:h-90 2xl:w-105 absolute z-10 top-12 right-0 2xl:right-10 animate-[heroGirl_2s_ease-out_both]" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-shape.png" />
-                <img className="h-90 xl:h-120 2xl:h-150 absolute z-10 top-0 left-40 xl:left-50 animate-[heroGirl_2s_ease-out_both]" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-girl.png"/>
-                <img className="h-20 xl:h-25 2xl:h-30 2xl:w-42 absolute z-20 top-28 xl:top-38 2xl:top-[30%] right-95 xl:right-125 2xl:right-150" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/enroll.png"/>
+                <img data-reveal="heroBoy" className="h-90 xl:h-120 2xl:h-150" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-boy.png"/>
+                <img className="h-40 xl:h-60 2xl:h-90 2xl:w-105 absolute z-10 top-12 right-0 2xl:right-10" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-shape.png" />
+                <img data-reveal="heroGirl" className="h-90 xl:h-120 2xl:h-150 absolute z-10 top-0 left-40 xl:left-50" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/hero-girl.png"/>
+                <img className="h-20 xl:h-25 2xl:h-30 2xl:w-42 absolute z-20 top-28 xl:top-38 2xl:top-[30%] right-95 xl:right-125 2xl:right-155 animate-[enrollImg_2s_linear_infinite]" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/enroll.png"/>
             </div>
         </div>    
     )

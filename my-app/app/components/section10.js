@@ -13,9 +13,9 @@ export default function Section10() {
             <img className="hidden md:block absolute top-25 left-0 h-30 xl:h-40" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/bear-in-tree.png" />
             <img className="hidden md:block absolute top-20 right-0 h-20 xl:h-30" src="https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/tree-doth-right.png" />
 
-            <h4 className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Blog New Articles!</h4>
-            <h2 className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] text-center ">Explore Blogs<br/> And News!</h2>
-            <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl text-center">Kindergarten is an early childhood educational environment where most <br className="hidden min-[420px]:block" />young children engage in foundational learning experiences.</p>
+            <h4 data-reveal="slideUp" className="text-[#EF6024] text-lg font-bold mb-[10px] text-[18px]">Blog New Articles!</h4>
+            <h2 data-reveal="slideUp" className="text-[#343434] text-[40px] sm:text-[50px] xl:text-[62px] font-bold leading-[50px] xl:leading-[72px] mb-[25px] text-center ">Explore Blogs<br/> And News!</h2>
+            <p data-reveal="slideUp" className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl text-center">Kindergarten is an early childhood educational environment where most <br className="hidden min-[420px]:block" />young children engage in foundational learning experiences.</p>
 
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-[30px]">
