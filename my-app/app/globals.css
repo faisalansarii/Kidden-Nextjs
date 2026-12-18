@@ -26,6 +26,21 @@ body {
 
 
 
+/* NavBar Drop Down */
+@keyframes dropDown {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+
+
+
 @keyframes pageReveal {
   from {
       transform: translateY(0);
@@ -146,3 +161,6 @@ body {
     transform: scaleX(1);
   }
 }
+
+
+

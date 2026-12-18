@@ -5,6 +5,7 @@ import Menu from "./components/menuBtn.js";
 import { Dosis } from 'next/font/google';
 
 import ScrollAnimations from "./ScrollAnimations.js";
+import NavBarDropDown from "./components/navBarDropDown";
 
 
 const geistSans = Geist({
@@ -44,14 +45,7 @@ export default function RootLayout({ children }) {
           <div className={`${dosis.className} w-300 text-black flex items-center justify-between px-12 lg:px-6 xl:px-20 2xl:px-0 py-3 h-23 bg-white`}>
               <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/logo.png" alt="Logo" className="w-28 h-12"/>
 
-              <div className={`${dosis.className} hidden lg:flex flex-row gap-7 text-lg font-semibold px-20`}>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Home</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Pages</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Programs</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Events</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Blog</p>
-                  <p className="cursor-pointer hover:text-[#EF6024] duration-400">Contact</p>
-              </div>
+              <NavBarDropDown />
 
               <div className="flex flex-row gap-6 items-center">
                   <a href="#"
