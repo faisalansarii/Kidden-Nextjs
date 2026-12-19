@@ -1,5 +1,5 @@
 import { Dosis } from 'next/font/google';
-
+import Link from 'next/link';
 
 const dosis = Dosis({
   subsets: ['latin'] ,
@@ -28,7 +28,7 @@ export default function Section1() {
                 <p className="text-[#5F5F5F] text-sm sm:text-md xl:text-xl font-semibold mb-[30px] lg:w-110 xl:w-full">Kindergarten is an early childhood educational environment where most young children engage in learning experiences.</p>
 
 
-                <a href="#"
+                <Link href="/online-admission"
                   className="group relative overflow-hidden flex 
                   h-13 w-40 items-center justify-center rounded-xl
                   bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
@@ -41,7 +41,7 @@ export default function Section1() {
                         <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
                         <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
                     </div>
-                </a>
+                </Link>
             </div>
 
             <div className="z-20 hidden lg:block relative mt-20 ml-20 w-110 xl:w-150 2xl:w-180">

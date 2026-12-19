@@ -1,9 +1,11 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from 'next/link';
 
 import Menu from "./components/menuBtn.js";
 import { Dosis } from 'next/font/google';
 
+import Section11 from "./components/section11"
 import ScrollAnimations from "./ScrollAnimations.js";
 import NavBarDropDown from "./components/navBarDropDown";
 
@@ -37,41 +39,41 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col overflow-x-hidden">
 
-        <ScrollAnimations />
+          <ScrollAnimations />
 
-        <div className="bg-white h-screen w-screen fixed inset-0 z-9999 animate-[pageReveal_0.6s_ease-out_both]"></div>
-        
-        <div className="w-screen flex justify-center sticky top-0 z-100 shadow-sm bg-white">
-          <div className={`${dosis.className} w-300 text-black flex items-center justify-between px-12 lg:px-6 xl:px-20 2xl:px-0 py-3 h-23 bg-white`}>
-              <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/logo.png" alt="Logo" className="w-28 h-12"/>
+          <div className="bg-white h-screen w-screen fixed inset-0 z-9999 animate-[pageReveal_0.6s_ease-out_both]"></div>
+          
+            <div className="w-screen flex justify-center sticky top-0 z-100 shadow-sm bg-white">
+              <div className={`${dosis.className} w-300 text-black flex items-center justify-between px-12 lg:px-6 xl:px-20 2xl:px-0 py-3 h-23 bg-white`}>
+                  <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/logo.png" alt="Logo" className="w-28 h-12"/>
 
-              <NavBarDropDown />
+                  <NavBarDropDown />
 
-              <div className="flex flex-row gap-6 items-center">
-                  <a href="#"
-                    className="group relative overflow-hidden hidden lg:flex 
-                    h-13 w-37 items-center justify-center rounded-xl
-                    bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
+                  <div className="flex flex-row gap-6 items-center">
+                      <Link href="/online-admission"
+                        className="group relative overflow-hidden hidden lg:flex 
+                        h-13 w-37 items-center justify-center rounded-xl
+                        bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">
 
-                    <span className="relative z-10">Online Admission</span>
+                        <span className="relative z-10">Online Admission</span>
 
-                    <div className="flex absolute -inset-x-4 inset-y-0">
-                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-0 group-hover:-translate-y-4"></span>
-                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-100 group-hover:-translate-y-4"></span>
-                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
-                      <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
-                    </div>
-                  </a>
-                  <Menu></Menu>
+                        <div className="flex absolute -inset-x-4 inset-y-0">
+                          <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-0 group-hover:-translate-y-4"></span>
+                          <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-100 group-hover:-translate-y-4"></span>
+                          <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-200 group-hover:-translate-y-4"></span>
+                          <span className="h-17 bg-[#F9B001] flex-1 rounded-t-2xl translate-y-13 transition-transform duration-400 delay-300 group-hover:-translate-y-4"></span>
+                        </div>
+                      </Link>
+                      <Menu></Menu>
+                  </div>
               </div>
-          </div>
 
 
-        </div>
+            </div>
 
-        {children}
+            {children}
         
-
+            <Section11 />
             <div className={`${dosis.className} relative`}>
                 <img src="https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/footer-background.png" className="w-full"/>
                 <p className="absolute bottom-2 text-center w-full text-white">© Copyright 2026 ThemeEaster. All Rights Reserved.</p>
