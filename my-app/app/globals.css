@@ -38,6 +38,28 @@ body {
   }
 }
 
+@keyframes dropUp {
+  from {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  to {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+}
+
+
+@keyframes hyphen {
+  from {
+    visibility: hidden;
+    transform: scaleX(0);
+  }
+  to {
+    visibility: visible;
+    transform: scaleX(1);
+  }
+}
 
 
 
