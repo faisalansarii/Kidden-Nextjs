@@ -50,7 +50,7 @@ export default function RootLayout({ children }) {
                   <NavBarDropDown />
 
                   <div className="flex flex-row gap-6 items-center">
-                      <Link href="/online-admission"
+                      <Link href="/online-admission" target="_blank"
                         className="group relative overflow-hidden hidden lg:flex 
                         h-13 w-37 items-center justify-center rounded-xl
                         bg-[#EF6024] text-[15px] font-bold text-white shadow-[inset_0_-3px_0_0_#F9B001]">

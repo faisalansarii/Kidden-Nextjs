@@ -18,9 +18,9 @@ export default function Card1({"data-reveal" : dataReveal , "data-delay" : dataD
                 <p className="text-[#5F5F5F] text-lg  text-center">{description}</p>
             </div>
 
-            <div className={`${color} h-12 w-12 rounded-2xl cursor-pointer absolute top-129 sm:top-120 md:top-114 xl:top-108 flex items-center justify-center`}>
+            <a href="#" className={`${color} h-12 w-12 rounded-2xl cursor-pointer absolute top-129 sm:top-120 md:top-114 xl:top-108 flex items-center justify-center`}>
                 <ArrowRight size={30} color="white"/>
-            </div>
+            </a>
         </div>
     )
 }

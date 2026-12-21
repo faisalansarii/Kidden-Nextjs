@@ -10,6 +10,9 @@ export default function page() {
     return (
         <div className={`${dosis.className} h-full w-full mb-20`}>
 
+            <div className="bg-white h-screen w-screen fixed inset-0 z-9999 animate-[pageReveal_0.6s_ease-out_both]"></div>
+
+
             <div className={`relative h-100 w-full bg-cover bg-[url(https://wp.dynamiclayers.net/kidden/wp-content/themes/kidden/assets/img/page-banner.jpg)] py-15 flex items-center justify-center`}>
                 <div className="z-50 flex flex-col items-center justify-center h-full w-full h-full">
                     <h4 className="bg-[#EF6024] text-white font-semibold mb-[10px] text-[10px] min-[440px]:text-[15px] px-2 min-[440px]:px-6 py-1 rounded-xl text-center">Online Admission!</h4>
